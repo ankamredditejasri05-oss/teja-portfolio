@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tejasri Ankamreddi | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of Tejasri Ankamreddi - Artificial Intelligence & Machine Learning student and Full Stack Web Development Intern. Exploring intelligent solutions and responsive web experiences.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@300;400;500;600;700;800&family=Sora:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <!-- Particle Background Canvas -->
+    <canvas id="particles-canvas"></canvas>
+    
+    <!-- Animated Glow Blobs (Aurora effect) -->
+    <div class="glow-blob blob-1"></div>
+    <div class="glow-blob blob-2"></div>
+    <div class="glow-blob blob-3"></div>
+    <div class="grid-overlay"></div>
+
+    <!-- Mouse follow glow -->
+    <div class="mouse-glow" id="mouse-glow"></div>
+
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Navigation Bar -->
+    <header class="header">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <span class="logo-text">T<span class="dot">.</span>A</span>
+            </a>
+            
+            <nav class="navbar" id="navbar">
+                <ul class="nav-menu">
+                    <li class="nav-item"><a href="#home" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+                    <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+                    <li class="nav-item"><a href="#certifications" class="nav-link">Certifications</a></li>
+                    <li class="nav-item"><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <button class="hamburger" id="hamburger-toggle" aria-label="Toggle navigation menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Home Section -->
+        <section id="home" class="section hero-section">
+            <div class="section-container">
+                <div class="hero-grid">
+                    
+                    <!-- Left Side: Profile Photo -->
+                    <div class="hero-image-container fade-in">
+                        <div class="profile-image-wrapper">
+                            <div class="profile-glow-border"></div>
+                            <img src="assets/images/Tejasri.jpeg" alt="Tejasri Ankamreddi" class="profile-image" loading="lazy">
+                        </div>
+                    </div>
+                    
+                    <!-- Right Side: Details -->
+                    <div class="hero-content slide-up">
+                        <span class="badge">AI & ML Engineer</span>
+                        <h1 class="hero-name">Tejasri Ankamreddi</h1>
+                        
+                        <!-- Typewriter typing effect -->
+                        <div class="typing-container">
+                            <span class="typing-prefix">I am a </span>
+                            <span id="typing-text" class="typing-text"></span>
+                            <span class="typing-cursor">|</span>
+                        </div>
+                        
+                        <p class="hero-intro">
+                            I am a Artificial intellijence and machine learning student and Full Stack Web Development intern with a strong interest problem solving, machine learning, and web application development. I enjoy solving real-world problems through data-driven insights and building responsive, user-friendly web applications. I am eager to continuously learn new technologies and contribute to innovative projects.
+                        </p>
+                        
+                        <div class="hero-buttons">
+                            <a href="#contact" class="btn btn-primary magnetic">Get in Touch <i data-lucide="arrow-right"></i></a>
+                            <a href="#projects" class="btn btn-secondary magnetic">View My Projects</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Details sub-section -->
+                <div class="academic-wrapper scroll-reveal">
+                    <h2 class="sub-section-title"><i data-lucide="graduation-cap"></i> Academic Journey</h2>
+                    <div class="timeline">
+                        <div class="timeline-line"></div>
+                        
+                        <!-- Timeline Item 1 -->
+                        <div class="timeline-item left-item scroll-reveal">
+                            <div class="timeline-dot"><i data-lucide="book-open"></i></div>
+                            <div class="timeline-card">
+                                <span class="timeline-date">2025 – 2028</span>
+                                <h3 class="timeline-title">Bachelor of Technology (B.Tech)</h3>
+                                <p class="timeline-specialization">Artificial intelligence and machine learning</p>
+                                <p class="timeline-college">Kakinada Institute of Engineering and Technology for women (KIET-W)</p>
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge">CGPA: 7.9</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 2 -->
+                        <div class="timeline-item right-item scroll-reveal">
+                            <div class="timeline-dot"><i data-lucide="award"></i></div>
+                            <div class="timeline-card">
+                                <span class="timeline-date">2022 – 2025</span>
+                                <h3 class="timeline-title">Diploma (SBTET)</h3>
+                                <p class="timeline-specialization">Computer Engineering (CME)</p>
+                                <p class="timeline-college">ISTS Women's Engineering College</p>
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge">Percentage: 83%</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Timeline Item 3 -->
+                        <div class="timeline-item left-item scroll-reveal">
+                            <div class="timeline-dot"><i data-lucide="school"></i></div>
+                            <div class="timeline-card">
+                                <span class="timeline-date">Completion: 2022</span>
+                                <h3 class="timeline-title">Secondary School Certificate (SSC)</h3>
+                                <p class="timeline-college">MJPAPBCW Residential School</p>
+                                <div class="timeline-badge-group">
+                                    <span class="timeline-badge">Percentage: 75.6%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section skills-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Excellence</span>
+                    <h2 class="section-title">My Skills & Expertise</h2>
+                    <p class="section-desc">A breakdown of my technical domain competencies and professional personal traits.</p>
+                </div>
+                
+                <div class="skills-grid">
+                    
+                    <!-- Technical Skills -->
+                    <div class="skills-category-wrapper scroll-reveal">
+                        <h3 class="skills-category-title"><i data-lucide="terminal"></i> Technical Skills</h3>
+                        <div class="skills-list">
+                            <!-- Skill 1 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box python-glow">
+                                    <i data-lucide="code-2"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Python</h4>
+                                    <p class="skill-desc">Core language for ML modeling, scripting, and data processing pipelines.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 2 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box ml-glow">
+                                    <i data-lucide="brain"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Machine Learning</h4>
+                                    <p class="skill-desc">Predictive modeling, regression, classification, and neural network concepts.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 3 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box html-glow">
+                                    <i data-lucide="layout"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">HTML</h4>
+                                    <p class="skill-desc">Structuring accessible, clean, and search-engine optimized web structures.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 4 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box css-glow">
+                                    <i data-lucide="palette"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">CSS</h4>
+                                    <p class="skill-desc">Designing modern glassmorphism layouts, flexbox/grid architectures, and animations.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 5 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box java-glow">
+                                    <i data-lucide="coffee"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Java</h4>
+                                    <p class="skill-desc">Object-oriented programming, data structures, and algorithmic problem-solving.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Personal Skills -->
+                    <div class="skills-category-wrapper scroll-reveal">
+                        <h3 class="skills-category-title"><i data-lucide="users"></i> Personal Skills</h3>
+                        <div class="skills-list">
+                            <!-- Skill 1 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box personal-glow">
+                                    <i data-lucide="zap"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Quick Learner</h4>
+                                    <p class="skill-desc">Rapidly acquiring mastery in modern SDKs, frameworks, and system design patterns.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 2 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box personal-glow">
+                                    <i data-lucide="users-2"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Team Collaboration</h4>
+                                    <p class="skill-desc">Thriving in cross-functional squads to construct cohesive software architectures.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 3 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box personal-glow">
+                                    <i data-lucide="message-square"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Communication Skills</h4>
+                                    <p class="skill-desc">Articulating analytical findings and design implementations to diverse audiences.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 4 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box personal-glow">
+                                    <i data-lucide="sparkles"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Creativity & Innovative Thinking</h4>
+                                    <p class="skill-desc">Crafting unique interface structures and custom problem-solving pipelines.</p>
+                                </div>
+                            </div>
+                            
+                            <!-- Skill 5 -->
+                            <div class="skill-card tilt-card">
+                                <div class="skill-icon-box personal-glow">
+                                    <i data-lucide="refresh-cw"></i>
+                                </div>
+                                <div class="skill-info">
+                                    <h4 class="skill-name">Adaptability to New Technologies</h4>
+                                    <p class="skill-desc">Evolving fluidly as tech landscapes shift, embracing next-gen AI stacks.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section projects-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Projects</h2>
+                    <p class="section-desc">A selection of my core developmental efforts in artificial intelligence, full stack, and machine learning.</p>
+                </div>
+                
+                <div class="projects-grid">
+                    
+                    <!-- Project 1 -->
+                    <article class="project-card tilt-card scroll-reveal">
+                        <div class="project-image-box">
+                            <img src="assets/images/project_chatbot.jpg" alt="AI Chatbot Project Preview" class="project-image" loading="lazy">
+                            <div class="project-image-overlay"></div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">AI CHATBOT</h3>
+                            <p class="project-desc">
+                                Developed an AI-powered chatbot that answers user queries using Natural Language Processing (NLP) and the OpenAI API. The chatbot provides real-time responses through a simple and user-friendly interface.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">Python</span>
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                                <span class="tag">Flask</span>
+                            </div>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i data-lucide="check-circle-2"></i> AI-Powered conversations</li>
+                                    <li><i data-lucide="check-circle-2"></i> Real-time responses</li>
+                                    <li><i data-lucide="check-circle-2"></i> Conversation history</li>
+                                    <li><i data-lucide="check-circle-2"></i> Responsive UI</li>
+                                    <li><i data-lucide="check-circle-2"></i> Fast and user-friendly interface</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="project-card tilt-card scroll-reveal">
+                        <div class="project-image-box">
+                            <img src="assets/images/project_portfolio.jpg" alt="Personal Portfolio Website Project Preview" class="project-image" loading="lazy">
+                            <div class="project-image-overlay"></div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">Personal Portfolio Website</h3>
+                            <p class="project-desc">
+                                Designed and developed a modern, responsive personal portfolio website showcasing academic achievements, technical skills, certifications, and projects with a premium futuristic UI.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">HTML</span>
+                                <span class="tag">CSS</span>
+                                <span class="tag">JavaScript</span>
+                            </div>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i data-lucide="check-circle-2"></i> Fully Responsive Design</li>
+                                    <li><i data-lucide="check-circle-2"></i> Glassmorphism Interface</li>
+                                    <li><i data-lucide="check-circle-2"></i> Smooth Animations</li>
+                                    <li><i data-lucide="check-circle-2"></i> Interactive Navigation</li>
+                                    <li><i data-lucide="check-circle-2"></i> Premium User Experience</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3 -->
+                    <article class="project-card tilt-card scroll-reveal">
+                        <div class="project-image-box">
+                            <img src="assets/images/project_wine.jpg" alt="Wine Quality Prediction Project Preview" class="project-image" loading="lazy">
+                            <div class="project-image-overlay"></div>
+                        </div>
+                        <div class="project-details">
+                            <h3 class="project-title">WINE QUALITY PREDICTION</h3>
+                            <p class="project-desc">
+                                Developed a Machine Learning model to predict the quality of wine based on its physicochemical properties such as acidity, sugar content, pH, alcohol level, and sulphates. The model analyzes the input features and predicts the wine quality, helping improve quality assessment through data-driven insights.
+                            </p>
+                            
+                            <div class="project-tags">
+                                <span class="tag">python</span>
+                                <span class="tag">Scikit-learn</span>
+                                <span class="tag">Machine Learning</span>
+                                <span class="tag">Pandas</span>
+                                <span class="tag">NumPy</span>
+                                <span class="tag">Matplotlib</span>
+                                <span class="tag">Seaborn</span>
+                                <span class="tag">Jupyter Notebook</span>
+                            </div>
+                            
+                            <div class="project-features">
+                                <h4>Key Features:</h4>
+                                <ul>
+                                    <li><i data-lucide="check-circle-2"></i> Predicts wine quality using Machine Learning.</li>
+                                    <li><i data-lucide="check-circle-2"></i> Performs data preprocessing and cleaning.</li>
+                                    <li><i data-lucide="check-circle-2"></i> Visualizes data using graphs and charts.</li>
+                                    <li><i data-lucide="check-circle-2"></i> Trains and evaluates multiple ML models.</li>
+                                    <li><i data-lucide="check-circle-2"></i> Uses physicochemical properties as input features.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </article>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section certifications-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Credentials</span>
+                    <h2 class="section-title">Certifications</h2>
+                    <p class="section-desc">Gained through rigorous training, hackathons, and global platforms.</p>
+                </div>
+                
+                <div class="certifications-grid">
+                    
+                    <!-- Cert 1 -->
+                    <div class="cert-card tilt-card scroll-reveal">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i data-lucide="trophy" class="cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Machine Learning Hackathon</h3>
+                        <span class="cert-org">International Institute of Information Technology Hyderabad (IIIT Hyderabad)</span>
+                        <p class="cert-desc">
+                            Participated in a Machine Learning Hackathon organized by IIIT Hyderabad, gaining practical experience in machine learning, data analysis, feature engineering, and solving real-world AI challenges.
+                        </p>
+                    </div>
+
+                    <!-- Cert 2 -->
+                    <div class="cert-card tilt-card scroll-reveal">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i data-lucide="award" class="cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Basics of Python</h3>
+                        <span class="cert-org">Infosys Springboard</span>
+                        <p class="cert-desc">
+                            Successfully completed the Basics of Python certification, building a strong foundation in Python programming, including variables, loops, functions, object-oriented programming, and problem-solving.
+                        </p>
+                    </div>
+
+                    <!-- Cert 3 -->
+                    <div class="cert-card tilt-card scroll-reveal">
+                        <div class="cert-glow"></div>
+                        <div class="cert-icon-wrapper">
+                            <i data-lucide="shield-check" class="cert-icon"></i>
+                        </div>
+                        <h3 class="cert-title">Zoho Creator Certification</h3>
+                        <span class="cert-org">Zoho Corporation</span>
+                        <p class="cert-desc">
+                            Successfully completed the Zoho Creator certification program, gaining practical knowledge in low-code application development, workflow automation, form creation, reports, dashboards, and business process automation using the Zoho Creator platform.
+                        </p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section contact-section">
+            <div class="section-container">
+                <div class="section-header scroll-reveal">
+                    <span class="section-subtitle">Get In Touch</span>
+                    <h2 class="section-title">Connect With Me</h2>
+                    <p class="section-desc">Have a question or want to work together? Drop a message below!</p>
+                </div>
+                
+                <div class="contact-grid">
+                    
+                    <!-- Contact Info (Left) -->
+                    <div class="contact-info scroll-reveal">
+                        <div class="contact-card">
+                            <h3 class="contact-card-title">Contact Information</h3>
+                            <p class="contact-name">Tejasri Ankamreddi</p>
+                            <p class="contact-statement">
+                                My goal is to become an AI & Machine Learning Engineer, building intelligent and impactful solutions that solve real-world problems through data, automation, and innovation.
+                            </p>
+                            
+                            <div class="contact-links">
+                                <a href="mailto:ankamredditejasri05@gmail.com" class="contact-link-item magnetic">
+                                    <div class="contact-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                                    </div>
+                                    <div class="contact-link-text">
+                                        <span>Email</span>
+                                        <strong>ankamredditejasri05@gmail.com</strong>
+                                    </div>
+                                </a>
+                                
+                                <a href="https://www.linkedin.com/in/tejasri-ankamreddi-580110382?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer" class="contact-link-item magnetic">
+                                    <div class="contact-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                                    </div>
+                                    <div class="contact-link-text">
+                                        <span>LinkedIn</span>
+                                        <strong>tejasri-ankamreddi</strong>
+                                    </div>
+                                </a>
+
+                                <a href="https://github.com/ankamredditejasri05-oss" target="_blank" rel="noopener noreferrer" class="contact-link-item magnetic">
+                                    <div class="contact-icon-box">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                    </div>
+                                    <div class="contact-link-text">
+                                        <span>GitHub</span>
+                                        <strong>ankamredditejasri05-oss</strong>
+                                    </div>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form (Right) -->
+                    <div class="contact-form-wrapper scroll-reveal">
+                        <form id="contact-form" class="contact-form">
+                            <!-- Honey Pot -->
+                            <input type="text" name="_honey" style="display:none">
+                            <input type="hidden" name="_template" value="box">
+                            <input type="hidden" name="_subject" value="New Portfolio Message!">
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="name" class="form-label">Full Name</label>
+                                    <input type="text" id="name" name="name" class="form-input" placeholder="Tejasri Ankamreddi" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" id="email" name="email" class="form-input" placeholder="ankamredditejasri05@gmail.com" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" id="subject" name="subject" class="form-input" placeholder="Project Collaboration" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea id="message" name="message" class="form-textarea" placeholder="Write your message here..." required></textarea>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary form-submit-btn magnetic" id="submit-btn">
+                                <span>Send Message</span> <i data-lucide="send"></i>
+                            </button>
+                            
+                            <div class="form-feedback hidden" id="form-feedback">
+                                <i data-lucide="check-circle" class="success-icon"></i>
+                                <span class="feedback-text">Thank you! Your message has been sent successfully.</span>
+                            </div>
+                        </form>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer-bottom">
+        <div class="footer-container">
+            <p>&copy; 2026 Tejasri Ankamreddi. All rights reserved.</p>
+            <p class="footer-tagline">Designed with <i data-lucide="heart" class="heart-icon"></i> & built with Antigravity</p>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript Script -->
+    <script src="script.js"></script>
+</body>
+</html>
